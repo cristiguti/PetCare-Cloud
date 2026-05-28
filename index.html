@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PetCare Cloud</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <span class="logo-icon">🐾</span>
+        <span class="logo-text">PetCare <span class="logo-green">Cloud</span></span>
+      </div>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#features">About</a></li>
+        <li><a href="#features">Services</a></li>
+        <li><a href="#how-it-works">FAQs</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn btn-primary">Book Appointment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Happy Pets, <br />Happy Life <span class="heart">♡</span></h1>
+        <p class="hero-sub">Book appointments for grooming, checkups, and more — all in one place.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary btn-lg">Book Appointment</a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg">Learn More →</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img
+          src=".vscode/Images/hello.1.png"
+          alt="Happy dog"
+          class="dog-photo"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <section class="features-strip" id="features">
+    <div class="container">
+      <div class="strip-grid">
+        <div class="strip-item">
+          <div class="strip-icon">📅</div>
+          <h3>Easy Booking</h3>
+          <p>Book appointments quickly and easily online.</p>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon">⏰</div>
+          <h3>Save Time</h3>
+          <p>Pick a time that works best for you and your pet.</p>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon">❤️</div>
+          <h3>Quality Care</h3>
+          <p>Professional care from people who love animals.</p>
+        </div>
+        <div class="strip-item">
+          <div class="strip-icon">🔔</div>
+          <h3>Reminders</h3>
+          <p>Get automatic reminders for your appointments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-icon">📋</div>
+          <div class="step-circle">1</div>
+          <h3>Choose a Service</h3>
+          <p>Select the service your pet needs.</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-icon">🕐</div>
+          <div class="step-circle">2</div>
+          <h3>Pick a Time</h3>
+          <p>Choose a convenient date and time.</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-icon">🐾</div>
+          <div class="step-circle">3</div>
+          <h3>We'll See You Soon!</h3>
+          <p>Bring your pet in and we'll take care of the rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-section" id="contact">
+    <div class="paw-watermark">🐾</div>
+    <div class="container cta-inner">
+      <img
+        src=".vscode/Images/hello.1.png"
+        alt="Fluffy dog"
+        class="cta-dog"
+      />
+      <div class="cta-content">
+        <h2>Ready to Book?</h2>
+        <p>Schedule an appointment today and give your pet the care they deserve.</p>
+        <form class="cta-form">
+          <input type="email" placeholder="Enter your email address" />
+          <button type="submit" class="btn btn-white btn-lg">Book Appointment</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">🐾</span>
+          <span class="logo-text">PetCare <span class="logo-green">Cloud</span></span>
+        </div>
+        <p>Better care for happy pets.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">FAQs</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#">Grooming</a>
+        <a href="#">Wellness Checkups</a>
+        <a href="#">Vaccinations</a>
+        <a href="#">Nail Trimming</a>
+        <a href="#">And More</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:5551234567">📞 (555) 123-4567</a>
+        <a href="mailto:hello@petcare.com">✉️ hello@petcare.com</a>
+        <span>📍 123 Doggie Lane, Puptown, PA 12345</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PetCare Cloud. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
